@@ -1,0 +1,36 @@
+# Variáveis de ambiente e segredos (NUNCA COMMITAR)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+service-account*.json
+
+# Dados reais ou relatórios locais (NUNCA COMMITAR)
+relatorios-reais/
+uploads-locais/
+backups/
+*.pdf
+*.bak
+*.dump
+
+# Dependências e builds
+node_modules/
+dist/
+build/
+.turbo/
+coverage/
+
+# Arquivos gerados pelo gerador sintético (podem ser recriados via script)
+db/synthetic-generator/output/
+
+# Logs e sistema operacional
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

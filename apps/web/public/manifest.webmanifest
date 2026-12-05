@@ -1,0 +1,18 @@
+{
+  "name": "Rumo RH — Gestão de Custos de Pessoal",
+  "short_name": "Rumo RH",
+  "description": "Sistema de gestão e análise de custos de funcionários",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#6800f8",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

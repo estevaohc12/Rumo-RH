@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #f5f0ff;
+  --color-brand-100: #ebe0ff;
+  --color-brand-200: #d8c2ff;
+  --color-brand-300: #bc96ff;
+  --color-brand-400: #9d5cff;
+  --color-brand-500: #7c1af8;
+  --color-brand-600: #6800f8;
+  --color-brand-700: #5500cc;
+  --color-brand-800: #4600a8;
+  --color-brand-900: #380085;
+  --color-brand-950: #240057;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}

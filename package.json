@@ -1,0 +1,37 @@
+{
+  "name": "rumo-rh",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sistema de Gestão e Análise de Custos de Funcionários — Rumo RH",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:all": "node scripts/dev-all.mjs",
+    "build": "pnpm -r --if-present run build",
+    "typecheck": "pnpm -r --if-present run typecheck",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "generate:synthetic": "tsx db/synthetic-generator/generate.ts",
+    "security:check-secrets": "node scripts/check-secrets.mjs",
+    "db:migrate": "node scripts/db-migrate.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8.11.10",
+    "decimal.js": "^10.4.3",
+    "exceljs": "^4.4.0",
+    "pdfkit": "^0.15.1",
+    "@types/pdfkit": "^0.13.5",
+    "jose": "^5.9.6",
+    "pg": "^8.13.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8",
+    "zod": "^4.6.6"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
